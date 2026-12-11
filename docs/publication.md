@@ -2,9 +2,31 @@
 
 ## v1.6.0 — 11 December 2026
 
-The app build and update identity are documented in [verification.md](verification.md).
-Release assets are compared with the verified local files before going live; the
-completed publication and anonymous-download record is added after publication.
+Both draft and published downloads were checked against the verified local files.
+All four public assets downloaded successfully without GitHub credentials, cookies
+or an Authorization header. Every file matched its expected size and SHA-256.
+
+| Asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `personal-tracker-v1.6.0.apk` | 22,906,482 | `63dd4f50abe9c1ae1f063771b85d1e3069d6638bfffeff86a928f2cfd6a1ac3e` |
+| `personal-tracker-v1.6.0.apk.sha256` | 95 | `5456420a4a68d1c01884063a3c57d5b88cc429f14478540fc1eac446fb106ce8` |
+| `personal-tracker-v1.6.0-verification.txt` | 1,708 | `77496448cf4851c967b81e65825195b82a47efb4fe9609a9cb1e0461a8404640` |
+| `personal-tracker-v1.6.0-third-party-notices.zip` | 156,080 | `47902847e31b64edcc8f2771654e28b2722bfb98516d114239f023532d61d95f` |
+
+The APK passed signature, package/version, embedded-source and 16 KB native alignment
+checks. The public and private releases contain identical APK bytes. Both releases
+are stable and immutable. Superseded v1.5.0 release downloads were removed only after
+v1.6.0 was verified; Git history and tags were retained.
+
+The development repository remains private. This repository remains public and
+contains only download documentation, notices and release assets. Public tag
+`v1.6.0` points to documentation commit
+`d6d0bff7909934a6c93a9237e0045a948add4a24`; the APK embeds the separate app source
+revision listed in [verification.md](verification.md).
+
+No emulator, connected-phone test or GitHub CI run was performed. See the
+[verification limits](verification.md#completed-checks-and-limits). These checks
+are not a guarantee that all device-specific crashes or missed notifications are absent.
 
 ---
 
