@@ -1,14 +1,14 @@
 # Third-party licences and notices
 
-Personal Tracker v1.5.0 uses third-party software and the Inter font. Their
+Personal Tracker v1.6.0 uses third-party software and the Inter font. Their
 copyrights, licences, notices and applicable terms remain in force. Publishing the
 APK does not relicense those components or make this app's private source code
 open source.
 
 The [`licenses/`](licenses/) directory supplies upstream licence and notice text
 alongside the download documentation. Keep these materials with any permitted
-redistribution. The original APK has not been rebuilt or modified for this public
-download. Some dependency notices are not embedded in that APK, so the companion
+redistribution. This release uses the same third-party dependencies as v1.5.0.
+Some dependency notices are not embedded in the APK, so the companion
 materials on this page are part of its distribution.
 
 ## Runtime libraries and font
@@ -74,7 +74,7 @@ its upstream 1.08 tag; MPL 2.0 comes from
 The Inter notice matches the APK asset. Upstream texts retain their original
 wording and formatting.
 
-This is a distribution notice collection for v1.5.0, not a legal certification,
+This is a distribution notice collection for v1.6.0, not a legal certification,
 an exhaustive software bill of materials or a security audit. It covers the
 identified runtime notice gap without including the private app source, signing
 keys, user receipts or development history. Future app builds must review their

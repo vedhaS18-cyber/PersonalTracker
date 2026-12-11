@@ -1,5 +1,15 @@
 # Release notes
 
+## v1.6.0 — 11 December 2026
+
+- Long-press a bill in an editable claim, then drag it up or down. Nearby cards animate aside and the list scrolls at its edges.
+- Keep the saved bill order in the claim, PDF, Excel and Claims backup. Submitted claims remain read-only.
+- Offer accessible Move bill up/down actions. Cancel unfinished drags when switching away from the app.
+- Refresh the displayed order after saving, including updates received during a save.
+- Remove unused older screens and helpers while preserving saved settings and existing records.
+
+Install over the existing app without uninstalling. Version code is 23; the package and signing identity are unchanged. No dependencies or permissions were added. [Checks and device-testing limits](docs/verification.md).
+
 ## v1.5.0 — 20 September 2026
 
 Published here on 5 October 2026, with the same APK bytes and update identity as the existing v1.5.0 release. There is no new app version or rebuild in this publication.

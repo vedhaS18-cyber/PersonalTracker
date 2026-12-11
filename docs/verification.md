@@ -1,53 +1,41 @@
-# Verify v1.5.0
+# Verify v1.6.0
 
-This public download reuses the existing signed APK without rebuilding or changing it. The public repository tag identifies the download documentation, not the private app source commit embedded in the APK.
+Built on 11 December 2026 from committed private source. Both repositories distribute the same APK bytes. The public tag identifies download documentation, not the Android source tree.
 
 | Item | Expected value |
 | --- | --- |
-| File | `personal-tracker-v1.5.0.apk` |
-| Size | 22,988,538 bytes |
-| SHA-256 | `33c5ad8fe56265673025c83dcf961153134df0c288c108a6b584faf975d86237` |
-| Version | 1.5.0, version code 22 |
+| File | `personal-tracker-v1.6.0.apk` |
+| Size | 22,906,482 bytes |
+| SHA-256 | `63dd4f50abe9c1ae1f063771b85d1e3069d6638bfffeff86a928f2cfd6a1ac3e` |
+| Version | 1.6.0, version code 23 |
 | Package | `com.everyday.expense.debug` |
 | Launcher name | Expense Tracker |
 | Minimum Android | 8.0 / API 26 |
 | Target Android API | 36 |
 | APK debugging | Disabled |
 | Signing certificate SHA-256 | `ecbf1f5b7ffc487131abc723bcb23fee47ad51a9140646fa9e9cf2839570c71a` |
-| Embedded private source revision | `486f38dd23f8a18267618d8fa815a94155ebcb92` |
+| Embedded private source revision | `2b8232b7c5d30101b9584467275bf632ebc58e96` |
 
-## Compare the file
+## Compare your download
 
-On Windows, open PowerShell in your download folder and run:
+Windows PowerShell: `Get-FileHash -Algorithm SHA256 .\personal-tracker-v1.6.0.apk`
 
-```powershell
-Get-FileHash -Algorithm SHA256 .\personal-tracker-v1.5.0.apk
-```
+macOS: `shasum -a 256 personal-tracker-v1.6.0.apk`
 
-On macOS:
+Linux: `sha256sum personal-tracker-v1.6.0.apk`
 
-```sh
-shasum -a 256 personal-tracker-v1.5.0.apk
-```
+Compare the result with the hash above and the release's `.apk.sha256` file. Use this official page rather than a checksum from an unknown mirror. Android also checks signing identity when updating your installation.
 
-On Linux:
+## Completed checks and limits
 
-```sh
-sha256sum personal-tracker-v1.5.0.apk
-```
+130 JVM tests in 29 suites passed; no failures, errors or skips. Perf lint: zero errors, 68 warnings. App and instrumented-test compilation passed. APK assembly, signature, package/version, non-debuggable status, embedded source, 16 KB ZIP alignment and four 64-bit native-library checks passed.
 
-The result must match the APK hash above and the release's `.apk.sha256` file. A checksum detects different bytes; use it from this official page rather than trusting a checksum supplied by an unknown mirror. Android also verifies the signing identity when updating an existing installation.
+Code review covered long-press handling, cancellation, concurrent saves, read-only claims, transactional order writes and preserved PDF/Excel ordering. The release review corrected stale displayed order after a source update during a save. Remaining lint warnings concern dependency/tooling notices and existing code; this is not a complete security audit.
 
-## What was verified for the app build
+No emulator, connected-phone test or GitHub CI run was performed. Instrumented tests were compiled, not executed. Actual drag fluidity, app switching, device-specific behaviour, scanning and notification delivery still need phone testing. These checks do not guarantee absence of all crashes or missed notifications. No dependencies, permissions or database schemas were changed.
 
-The 20 September 2026 build passed 114 local unit tests in 25 suites with zero failures, errors or skips. Full DeviceTest lint reported zero errors and 45 existing warnings. App compilation, instrumented-test source compilation and APK assembly passed. Instrumented tests were compiled, not executed for that update.
+## Distribution
 
-The package, version, non-debuggable status, signing certificate and embedded source revision were checked. The APK passed 16 KB ZIP alignment and checks of all four packaged 64-bit native libraries. Independent code review covered batch import, failures, cancellation, cleanup, draft migration and filter defaults.
+The release includes the APK, checksum, verification text and third-party notice ZIP. Keep applicable notices with copies you distribute. Install over the existing app without uninstalling. This is a GitHub distribution, not a Play Store release.
 
-No new emulator or physical-phone testing is claimed for this publication. Real-paper scanning, glare/low light, actual filters and gallery crops, EXIF/PDF handling, older Android and process termination during scanning remain device checks. This is not a complete security audit, a guarantee of notification coverage or a Play Store submission.
-
-## Public distribution checks
-
-The APK, checksum and original verification text are copied as unchanged release assets. A fourth asset provides the accompanying third-party licence and notice texts. Publication checks compare uploaded and downloaded files with the verified local bytes, check access without GitHub credentials and confirm the development repository remains private. The completed publication result is recorded in [publication.md](publication.md).
-
-The original verification attachment mentions a source/tag commit and historical CI results. Those refer to the private app build, not a public build workflow. This downloads repository has no app build workflow.
+Uploaded assets are checked against the verified local files before publication. The completed download-verification record is in [publication.md](publication.md).

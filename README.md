@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vedhaS18-cyber/PersonalTracker/releases/download/v1.5.0/personal-tracker-v1.5.0.apk"><img src="assets/download-android.svg" alt="Download for Android — v1.5.0" width="272" height="52"></a>
+  <a href="https://github.com/vedhaS18-cyber/PersonalTracker/releases/download/v1.6.0/personal-tracker-v1.6.0.apk"><img src="assets/download-android.svg" alt="Download for Android — v1.6.0" width="272" height="52"></a>
 </p>
 
 <p align="center">
@@ -29,13 +29,14 @@ A bank alert remembers the amount. Personal Tracker helps you remember **what it
 | Capture recognised payment notifications from apps you select. | Collect image and PDF receipts in organised claims. |
 | Add a purpose now, from a notification, or during a later review. | Scan up to 10 pages in one session, with an adjustable crop. |
 | Filter by bank and review spending across Today, This month and All time. | Crop existing gallery photos; keep Original or opt into Filters. |
-| Add cash payments and missed expenses manually. | Generate claim documents and keep a separate Claims backup. |
+| Add cash payments and missed expenses manually. | Long-press and drag bills to reorder them before PDF/Excel export. |
+| Keep spending separate from expense claims. | Generate claim documents and keep a separate Claims backup. |
 
 The optional scanner uses Google Play services and may download its module on first use. Ordinary camera capture and direct Gallery attachment are also available. [How scanning handles your data →](PRIVACY.md#receipt-scanning)
 
 ## Get started
 
-1. **[Download the Android APK](https://github.com/vedhaS18-cyber/PersonalTracker/releases/download/v1.5.0/personal-tracker-v1.5.0.apk).** You don't need a GitHub account. Choose the `.apk`, not a “Source code” archive.
+1. **[Download the Android APK](https://github.com/vedhaS18-cyber/PersonalTracker/releases/download/v1.6.0/personal-tracker-v1.6.0.apk).** You don't need a GitHub account. Choose the `.apk`, not a “Source code” archive.
 2. **Install and open Expense Tracker.** That's the name currently shown on your phone. If Android asks, allow installation from your browser or file manager; you can turn that permission off afterwards. Keep Play Protect enabled.
 3. **Choose how to record spending.** Use manual entry, or enable notification access in Spending settings and select the apps whose payment alerts you want captured.
 
@@ -50,7 +51,7 @@ The optional scanner uses Google Play services and may download its module on fi
 
 ## Downloads you can verify
 
-**Current version: v1.5.0** · Built 20 September 2026 · Publicly available since 5 October 2026
+**Current version: v1.6.0** · Released 11 December 2026
 
 Each release includes the signed APK, its SHA-256 checksum, a verification record and accompanying third-party licence notices. [Verify your download →](docs/verification.md)
 

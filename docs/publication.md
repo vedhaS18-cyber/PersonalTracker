@@ -1,5 +1,15 @@
 # Public download publication
 
+## v1.6.0 — 11 December 2026
+
+The app build and update identity are documented in [verification.md](verification.md).
+Release assets are compared with the verified local files before going live; the
+completed publication and anonymous-download record is added after publication.
+
+---
+
+# Historical v1.5.0 publication
+
 Published and verified on **5 October 2026**. The app identity and original build
 checks are documented in [verification.md](verification.md).
 
